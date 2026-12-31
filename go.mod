@@ -1,6 +1,6 @@
 module github.com/sboehler/knut
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/cheggaaa/pb/v3 v3.1.4
@@ -15,8 +15,8 @@ require (
 	github.com/spf13/pflag v1.0.5
 	go.uber.org/multierr v1.11.0
 	golang.org/x/exp v0.0.0-20230817173708-d852ddb80c63
-	golang.org/x/sync v0.3.0
-	golang.org/x/text v0.12.0
+	golang.org/x/sync v0.21.0
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v2 v2.4.0
 )
 
